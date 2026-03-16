@@ -1,0 +1,21 @@
+.one{
+    color:red;
+}
+#two{
+    color:blue;
+}
+.three{
+    color:green;
+}
+h2{
+    color:purple; 
+    background-color: aqua;
+    padding-top: 20px;
+    padding-left: 20px;
+    margin-top: 20px;
+    margin-left: 20px ;
+    border-style:dotted;
+    border-color: brown;
+    border-width: 5px;
+    padding:40px;
+}
